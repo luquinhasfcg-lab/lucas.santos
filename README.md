@@ -1,4 +1,4 @@
-# Oii, eu sou o lucas santos 😀
+# Oii, eu sou o Lucas Santos 😀
 
 
 -💼 Hoje trabalho com Seguros
